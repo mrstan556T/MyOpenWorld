@@ -112,3 +112,51 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Licensed raw assets kept in the project but out of the public repository
+# (Asset Store EULA / Mixamo terms forbid redistributing the raw files).
+# Restore: see Docs/ASSET_SOURCES.md.
+# Mixamo characters (Peasant Girl / Peasant Man): download from mixamo.com, then run Tools/make_traveler_masks.py
+/Assets/_EchoesOfEden/Art/Models/Characters/Traveler/
+/Assets/_EchoesOfEden/Art/Models/Characters/Traveler.meta
+/Assets/_EchoesOfEden/Art/Animations/Suriyun/
+/Assets/_EchoesOfEden/Art/Animations/Suriyun.meta
+/Assets/_EchoesOfEden/Art/Animations/Mixamo/
+/Assets/_EchoesOfEden/Art/Animations/Mixamo.meta
+
+# Build output and self-test captures
+/Build/
+/Docs/screenshots/*.raw
+
+# Tripo DCC Bridge plugin (third-party) and its auto-cleaned import folder
+Packages/com.tripo3d.unitybridge/
+Assets/TripoModels/
+Assets/TripoModels.meta
+Tools/ai3d/out/
+Docs/tools/human_src/
+
+
+# Paid / external photoreal packs copied from SSD backup or extracted from Drive (never push)
+/Assets/LeartesStudios/
+/Assets/LeartesStudios.meta
+/Assets/Forst/
+/Assets/Forst.meta
+/Assets/_EchoesOfEden/Art/External/
+/Assets/_EchoesOfEden/Art/External.meta
+/Assets/_EchoesOfEden/Art/Models/SF_Env/
+/Assets/_EchoesOfEden/Art/Models/SF_Env.meta
+
+# Additional local Unity Asset Store packs (excluded per EULA & GitHub LFS quota) and legacy HDRP/WIP captures
+/Assets/TerrainSampleAssets/
+/Assets/TerrainSampleAssets.meta
+/Assets/Medieval Props Pack 01/
+/Assets/Medieval Props Pack 01.meta
+/Assets/Medieval village/
+/Assets/Medieval village.meta
+/Assets/Vefects/
+/Assets/Vefects.meta
+/Docs/screenshots/hdrp_v2/
+/Docs/screenshots/wip/
+/Docs/screenshots/Docs/
+/ProjectSettings/HDRPProjectSettings.asset
+

@@ -1,0 +1,22 @@
+# Settings read by the Claude Code Game Studios agents and skills (.claude/agents, .claude/skills).
+# Only the agents and skills are installed here: no CCGS hooks, settings or statusline.
+# See .claude/docs/effects-map.md for every key.
+
+schema_version: 1
+
+framework:
+  version: 1.3.0
+
+engine:
+  name: Unity
+  version: "6000.3.30f1"
+  language: C#
+  rendering: URP 17.3
+  physics: PhysX
+  code_root: Assets/_EchoesOfEden
+
+modes:
+  rigor: minimal
+
+updates:
+  check: false

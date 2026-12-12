@@ -1,0 +1,417 @@
+# Asset không được tham chiếu bằng GUID (quét 2026-12-10, commit b2b8714)
+        3805  Assets/ColonySimulator/Materials/Black.mat
+        3857  Assets/ColonySimulator/Materials/Bread.mat
+        3859  Assets/ColonySimulator/Materials/Bush.mat
+        3872  Assets/ColonySimulator/Materials/Coal.mat
+        3919  Assets/ColonySimulator/Materials/Flag.mat
+        3854  Assets/ColonySimulator/Materials/Floor.mat
+        3851  Assets/ColonySimulator/Materials/Gold.mat
+        3865  Assets/ColonySimulator/Materials/GoldOrange.mat
+        3855  Assets/ColonySimulator/Materials/Grass.mat
+        3821  Assets/ColonySimulator/Materials/GrayLight.mat
+        3855  Assets/ColonySimulator/Materials/Leaf.mat
+        3862  Assets/ColonySimulator/Materials/LeafDark.mat
+        3867  Assets/ColonySimulator/Materials/Metal.mat
+        3856  Assets/ColonySimulator/Materials/Pig.mat
+        3072  Assets/ColonySimulator/Materials/Poof.mat
+        3072  Assets/ColonySimulator/Materials/PoofGlow.mat
+        3858  Assets/ColonySimulator/Materials/Rock.mat
+        3939  Assets/ColonySimulator/Materials/Texture Equipment.mat
+        3938  Assets/ColonySimulator/Materials/Texture_Building.mat
+        3939  Assets/ColonySimulator/Materials/Texture_Character.mat
+        3935  Assets/ColonySimulator/Materials/Texture_Props.mat
+        3938  Assets/ColonySimulator/Materials/Texture_Resource.mat
+        3936  Assets/ColonySimulator/Materials/Texture_Trader.mat
+        3941  Assets/ColonySimulator/Materials/Texture_Vegetation.mat
+        3823  Assets/ColonySimulator/Materials/Tomato.mat
+        3864  Assets/ColonySimulator/Materials/ToolMetal.mat
+        3861  Assets/ColonySimulator/Materials/ToolWood.mat
+        3855  Assets/ColonySimulator/Materials/Wheat.mat
+        3863  Assets/ColonySimulator/Materials/Wood.mat
+        3862  Assets/ColonySimulator/Materials/WoodDark.mat
+        3861  Assets/ColonySimulator/Materials/WoodLight.mat
+       20348  Assets/ColonySimulator/Models/Items/Gold.fbx
+       18588  Assets/ColonySimulator/Models/Items/Metal.fbx
+       20076  Assets/ColonySimulator/Models/Tools/Hammer.fbx
+       21468  Assets/ColonySimulator/Models/Tools/Pickaxe2.fbx
+      199013  Assets/ColonySimulator/Sprites/Icons/Antenna 2.png
+      175707  Assets/ColonySimulator/Sprites/Icons/Antenna tower.png
+      144740  Assets/ColonySimulator/Sprites/Icons/Antenna.png
+      174973  Assets/ColonySimulator/Sprites/Icons/Apple.png
+      139939  Assets/ColonySimulator/Sprites/Icons/BBQ Grill.png
+      151432  Assets/ColonySimulator/Sprites/Icons/Barrel oil .png
+      232563  Assets/ColonySimulator/Sprites/Icons/Barrel.png
+      220396  Assets/ColonySimulator/Sprites/Icons/Barricade .png
+      190456  Assets/ColonySimulator/Sprites/Icons/Beer Barril.png
+      240308  Assets/ColonySimulator/Sprites/Icons/Beer.png
+      220348  Assets/ColonySimulator/Sprites/Icons/Bidon 2.png
+      190866  Assets/ColonySimulator/Sprites/Icons/Boar.png
+      264470  Assets/ColonySimulator/Sprites/Icons/Bone.png
+      216884  Assets/ColonySimulator/Sprites/Icons/Bone2.png
+       38677  Assets/ColonySimulator/Sprites/Icons/Boots.png
+      201840  Assets/ColonySimulator/Sprites/Icons/Box.png
+       33551  Assets/ColonySimulator/Sprites/Icons/Bread.png
+      302906  Assets/ColonySimulator/Sprites/Icons/Broadcast Tower.png
+      153791  Assets/ColonySimulator/Sprites/Icons/Bullet.png
+      246245  Assets/ColonySimulator/Sprites/Icons/BushJungle.png
+      151679  Assets/ColonySimulator/Sprites/Icons/Carrot.png
+      216070  Assets/ColonySimulator/Sprites/Icons/Chainsaw.png
+      136891  Assets/ColonySimulator/Sprites/Icons/Coal.png
+       50177  Assets/ColonySimulator/Sprites/Icons/Colonist.png
+       78624  Assets/ColonySimulator/Sprites/Icons/Colonist2.png
+      182464  Assets/ColonySimulator/Sprites/Icons/Dead Boar.png
+      215191  Assets/ColonySimulator/Sprites/Icons/Dead Deer.png
+      181731  Assets/ColonySimulator/Sprites/Icons/Dead tree 2.png
+      173684  Assets/ColonySimulator/Sprites/Icons/Deer.png
+      180624  Assets/ColonySimulator/Sprites/Icons/Desert scarf female.png
+      216848  Assets/ColonySimulator/Sprites/Icons/Desert scarf male.png
+      222905  Assets/ColonySimulator/Sprites/Icons/Distillery.png
+      175481  Assets/ColonySimulator/Sprites/Icons/Engine.png
+      296141  Assets/ColonySimulator/Sprites/Icons/Factory 2.png
+      205165  Assets/ColonySimulator/Sprites/Icons/Factory.png
+      254953  Assets/ColonySimulator/Sprites/Icons/Farm.png
+      184396  Assets/ColonySimulator/Sprites/Icons/FirePlace.png
+      158114  Assets/ColonySimulator/Sprites/Icons/Flag.png
+      209571  Assets/ColonySimulator/Sprites/Icons/Fuel container.png
+      191625  Assets/ColonySimulator/Sprites/Icons/Gas Canister.png
+      197770  Assets/ColonySimulator/Sprites/Icons/Generetor.png
+       46927  Assets/ColonySimulator/Sprites/Icons/Gold bar 2.png
+      181219  Assets/ColonySimulator/Sprites/Icons/Gold bar pile 2.png
+      204056  Assets/ColonySimulator/Sprites/Icons/Gold bar pile.png
+       53347  Assets/ColonySimulator/Sprites/Icons/Gold bar.png
+      220717  Assets/ColonySimulator/Sprites/Icons/Gold mine.png
+      206505  Assets/ColonySimulator/Sprites/Icons/Gold ore.png
+      202103  Assets/ColonySimulator/Sprites/Icons/Gold.png
+      125006  Assets/ColonySimulator/Sprites/Icons/Handgun.png
+      149069  Assets/ColonySimulator/Sprites/Icons/Hat.png
+      260073  Assets/ColonySimulator/Sprites/Icons/House.png
+      226348  Assets/ColonySimulator/Sprites/Icons/Kitchen.png
+      186501  Assets/ColonySimulator/Sprites/Icons/Ligh.png
+      204888  Assets/ColonySimulator/Sprites/Icons/Log pile 2.png
+      149352  Assets/ColonySimulator/Sprites/Icons/Machine gun.png
+      110201  Assets/ColonySimulator/Sprites/Icons/Main Base.png
+      172304  Assets/ColonySimulator/Sprites/Icons/Meat.png
+       48110  Assets/ColonySimulator/Sprites/Icons/Metal .png
+      124285  Assets/ColonySimulator/Sprites/Icons/Metal bar 2.png
+      136252  Assets/ColonySimulator/Sprites/Icons/Metal bar pile 2.png
+      145716  Assets/ColonySimulator/Sprites/Icons/Metal bar pile.png
+      186303  Assets/ColonySimulator/Sprites/Icons/Mine.png
+       45665  Assets/ColonySimulator/Sprites/Icons/Mummy.png
+      143964  Assets/ColonySimulator/Sprites/Icons/Oil deposit .png
+      121771  Assets/ColonySimulator/Sprites/Icons/Oil deposit 2 .png
+      263276  Assets/ColonySimulator/Sprites/Icons/Oil pump.png
+      201147  Assets/ColonySimulator/Sprites/Icons/Panel solar.png
+      209559  Assets/ColonySimulator/Sprites/Icons/Pine tree.png
+      200623  Assets/ColonySimulator/Sprites/Icons/Pipe.png
+      191174  Assets/ColonySimulator/Sprites/Icons/Plank metal 1.png
+      178289  Assets/ColonySimulator/Sprites/Icons/Plank metal 2.png
+      185264  Assets/ColonySimulator/Sprites/Icons/Plank metal 3.png
+      179665  Assets/ColonySimulator/Sprites/Icons/Plank wood.png
+      221039  Assets/ColonySimulator/Sprites/Icons/Power plant.png
+       57943  Assets/ColonySimulator/Sprites/Icons/Raw meat.png
+      126772  Assets/ColonySimulator/Sprites/Icons/Rifle.png
+      150059  Assets/ColonySimulator/Sprites/Icons/Rock .png
+      185052  Assets/ColonySimulator/Sprites/Icons/Rock 1.png
+      137839  Assets/ColonySimulator/Sprites/Icons/Rock 2 .png
+      201876  Assets/ColonySimulator/Sprites/Icons/Rock 3.png
+       44713  Assets/ColonySimulator/Sprites/Icons/Skeleton.png
+      145880  Assets/ColonySimulator/Sprites/Icons/Statue.png
+      198308  Assets/ColonySimulator/Sprites/Icons/Storage 2.png
+      211518  Assets/ColonySimulator/Sprites/Icons/Storage.png
+      255572  Assets/ColonySimulator/Sprites/Icons/Tech Building .png
+      178043  Assets/ColonySimulator/Sprites/Icons/Tent.png
+      243377  Assets/ColonySimulator/Sprites/Icons/Tower .png
+      193098  Assets/ColonySimulator/Sprites/Icons/Tower 2 .png
+      208995  Assets/ColonySimulator/Sprites/Icons/Tree.png
+      150789  Assets/ColonySimulator/Sprites/Icons/Turrent.png
+      192575  Assets/ColonySimulator/Sprites/Icons/Vehicle.png
+      205501  Assets/ColonySimulator/Sprites/Icons/Wall .png
+      229301  Assets/ColonySimulator/Sprites/Icons/Wall 1 .png
+      187695  Assets/ColonySimulator/Sprites/Icons/Wall 3 .png
+      231643  Assets/ColonySimulator/Sprites/Icons/Water Building uc.png
+      246130  Assets/ColonySimulator/Sprites/Icons/Water Building.png
+      148366  Assets/ColonySimulator/Sprites/Icons/Water pump.png
+      163805  Assets/ColonySimulator/Sprites/Icons/Water source.png
+      238186  Assets/ColonySimulator/Sprites/Icons/Water tank.png
+      178095  Assets/ColonySimulator/Sprites/Icons/Watermelon.png
+      195386  Assets/ColonySimulator/Sprites/Icons/Weapon building.png
+      196074  Assets/ColonySimulator/Sprites/Icons/Weel.png
+      136256  Assets/ColonySimulator/Sprites/Icons/Wheelbarrow.png
+       41330  Assets/ColonySimulator/Sprites/Icons/Zombie.png
+       57967  Assets/ColonySimulator/Sprites/Icons/arrow3.png
+       60657  Assets/ColonySimulator/Sprites/Icons/backpack.png
+       93750  Assets/ColonySimulator/Sprites/Icons/boy.png
+       22020  Assets/ColonySimulator/Sprites/Icons/bullet3.png
+       64481  Assets/ColonySimulator/Sprites/Icons/coin1.png
+       80898  Assets/ColonySimulator/Sprites/Icons/coin3.png
+       45659  Assets/ColonySimulator/Sprites/Icons/coins.png
+      171274  Assets/ColonySimulator/Sprites/Icons/etransformer.png
+       43520  Assets/ColonySimulator/Sprites/Icons/flag_colony.png
+      196906  Assets/ColonySimulator/Sprites/Icons/furnace.png
+       97314  Assets/ColonySimulator/Sprites/Icons/girl.png
+       53261  Assets/ColonySimulator/Sprites/Icons/handgun2.png
+       70882  Assets/ColonySimulator/Sprites/Icons/pipe2.png
+       66285  Assets/ColonySimulator/Sprites/Icons/road.png
+       50879  Assets/ColonySimulator/Sprites/Icons/wall_door.png
+       10771  Assets/CombatGirlsCharacterPack/Biperworks_Tools/CI/Biperworks_CI.png
+        7670  Assets/CombatGirlsCharacterPack/CombatGirl_Shield/Materials/Weapon/Weapon_Shield_Axe_02.mat
+        7670  Assets/CombatGirlsCharacterPack/CombatGirl_Shield/Materials/Weapon/Weapon_Shield_Axe_03.mat
+        7672  Assets/CombatGirlsCharacterPack/CombatGirl_Shield/Materials/Weapon/Weapon_Shield_Sword_02.mat
+        7670  Assets/CombatGirlsCharacterPack/CombatGirl_Shield/Materials/Weapon/Weapon_Shield_Sword_03.mat
+       17517  Assets/CombatGirlsCharacterPack/CombatGirl_Shield/Prefab/Humanoid_F_SwordShield.prefab
+       61104  Assets/CombatGirlsCharacterPack/CombatGirl_Shield/Sword_Shiled_Girl_Scene.unity
+        1643  Assets/Forst/CTI Runtime Components/CTI Runtime Components URP 14plus/Prefabs/CTI Windzone URP.prefab
+      147838  Assets/Forst/CTI Runtime Components/CTI Runtime Components URP 14plus/Shaders/CTI URP SG Billboard Simple.shadergraph
+        9394  Assets/Forst/Conifers [BOTD]/Render Pipeline Support/URP/Prefabs/PF Conifer Bare BOTD URP.prefab
+        9392  Assets/Forst/Conifers [BOTD]/Render Pipeline Support/URP/Prefabs/PF Conifer Small BOTD URP.prefab
+        9396  Assets/Forst/Conifers [BOTD]/Render Pipeline Support/URP/Prefabs/PF Conifer Tall BOTD URP.prefab
+     6451292  Assets/Forst/Conifers [BOTD]/Sources/Textures/BODT Conifer Branches [Trans] [Smoothness].psd
+     1732132  Assets/Forst/Conifers [BOTD]/Sources/Textures/BODT Conifer Branches_Normal combined.tif
+     4147988  Assets/Forst/Conifers [BOTD]/Sources/Textures/BODT Conifer x Stump [Albedo] [Smoothness].tif
+    14114584  Assets/Forst/Conifers [BOTD]/Sources/Textures/BODT Conifer x Stump [Normal] [AO] [Specular].tif
+      208736  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Bare/Conifer Bare A.tif
+     3722276  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Bare/Conifer Bare DO.tif
+      404422  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Bare/Conifer Bare [Albedo].png
+      290056  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Medium/Conifer Medium A.tif
+     1225160  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Medium/Conifer Medium DO.tif
+      540679  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Medium/Conifer Medium [Albedo].png
+      407404  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Small/Conifer Small A.tif
+     1440192  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Small/Conifer Small DO.tif
+      738729  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Small/Conifer Small [Albedo].png
+      232316  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Tall/Conifer Tall A.tif
+     3355652  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Tall/Conifer Tall DO.tif
+      442294  Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Tall/Conifer Tall [Albedo].png
+        3994  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Materials/MI_Asset_01.mat
+        3992  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Materials/MI_Bushes.mat
+        3818  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Materials/MI_Mossy_Rock.mat
+        3991  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Materials/MI_Rock_B.mat
+        3818  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Materials/MI_Stones_01.mat
+        3801  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Materials/No Name.mat
+        3831  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/Fbx Default Material.mat
+        3997  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_CascadeTree.mat
+        3818  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Dandelion.mat
+        3821  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_EldenPlant_01.mat
+        3818  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Fern_1a_01.mat
+        3818  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Fern_1a_02.mat
+        3813  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Grass.mat
+        3815  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Layered.mat
+        3887  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_MountineTree.mat
+        3814  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Poppy.mat
+        3818  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_TallGrass.mat
+        3820  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_TallGrass_02.mat
+        3890  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Tree02_OldLeaves.mat
+        3883  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Trees03.mat
+        3994  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Trees_01.mat
+        3815  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Twig_01.mat
+        3888  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Vegetation_03.mat
+        3820  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_Vegetation_04.mat
+        3817  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/MI_WaterLily.mat
+        3801  Assets/LeartesStudios/MedievalLakesideTown/Art/Meshes/Vegetation/Materials/No Name.mat
+      117065  Assets/LeartesStudios/MedievalLakesideTown/Art/Particles/PS_Fog.prefab
+        3192  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_BushDebris01.prefab
+        3192  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_BushDebris02.prefab
+        9057  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_ChoppingLog_AA.prefab
+        8746  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Dandelion.prefab
+       11723  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_EldenPlant_01.prefab
+       11245  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Fern_1a.prefab
+       11289  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Fern_1a_Cluster1.prefab
+        8589  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Grass.prefab
+       12596  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Mountain.prefab
+        8801  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Poppy.prefab
+       11461  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Rock_01.prefab
+        9023  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Rock_02.prefab
+        9011  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Rock_03.prefab
+        9026  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Rock_04.prefab
+        9010  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Rock_05.prefab
+        9011  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Rock_06.prefab
+        9025  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Rock_07.prefab
+       11494  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Rockbulk1_LOD0.prefab
+        3615  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Stone_01.prefab
+        3615  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Stone_02.prefab
+        3615  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Stone_03.prefab
+        3615  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Stone_04.prefab
+        8829  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_TallDryGrass.prefab
+        3631  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_Tree_05.prefab
+        8606  Assets/LeartesStudios/MedievalLakesideTown/Art/Prefabs/SM_WaterLily.prefab
+       33997  Assets/LeartesStudios/MedievalLakesideTown/Art/Shadergraphs/SubG_DepthFade2.shadersubgraph
+         887  Assets/LeartesStudios/MedievalLakesideTown/Art/Terrain/Dirt.terrainlayer
+         862  Assets/LeartesStudios/MedievalLakesideTown/Art/Terrain/Grass.terrainlayer
+         862  Assets/LeartesStudios/MedievalLakesideTown/Art/Terrain/Stone.terrainlayer
+       21752  Assets/Monsters Ultimate Pack 09 Cute Series/Cyclops Bat Cute Series/Scenes/Demo.unity
+       21952  Assets/Monsters Ultimate Pack 09 Cute Series/Cyclops Bat Mage Cute Series/Scenes/Demo.unity
+       21954  Assets/Monsters Ultimate Pack 09 Cute Series/Cyclops Bat Wizard Cute Series/Scenes/Demo.unity
+       22103  Assets/Monsters Ultimate Pack 09 Cute Series/Dragon Blizzard Cute Series/Scenes/Demo.unity
+       21725  Assets/Monsters Ultimate Pack 09 Cute Series/Dragon Ice Cute Series/Scenes/Demo.unity
+       21718  Assets/Monsters Ultimate Pack 09 Cute Series/Dragon Water Cute Series/Scenes/Demo.unity
+       21958  Assets/Monsters Ultimate Pack 09 Cute Series/Imp Demon Cute Series/Scenes/Demo.unity
+       21944  Assets/Monsters Ultimate Pack 09 Cute Series/Imp Devil Cute Series/Scenes/Demo.unity
+       21747  Assets/Monsters Ultimate Pack 09 Cute Series/Imp Mischief Cute Series/Scenes/Demo.unity
+       25094  Assets/Monsters Ultimate Pack 09 Cute Series/Treant Forest Cute Series/Scenes/Demo.unity
+       24526  Assets/Monsters Ultimate Pack 09 Cute Series/Treant Minion Cute Series/Scenes/Demo.unity
+       24694  Assets/Monsters Ultimate Pack 09 Cute Series/Treant Tree Cute Series/Scenes/Demo.unity
+       21723  Assets/Monsters Ultimate Pack 09 Cute Series/Worm Creep Cute Series/Scenes/Demo.unity
+       21721  Assets/Monsters Ultimate Pack 09 Cute Series/Worm Rot Cute Series/Scenes/Demo.unity
+       21726  Assets/Monsters Ultimate Pack 09 Cute Series/Worm Stink Cute Series/Scenes/Demo.unity
+        2248  Assets/RPGTinyHeroWavePBR/Material/DefaultPBR.mat
+       38624  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS02_Niddle.fbx
+       47104  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS03_Sword.fbx
+       44048  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS05_Sword.fbx
+       41232  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS06_Sword.fbx
+       45808  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS07_Sword.fbx
+       46704  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS08_Sword.fbx
+       56192  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS09_Sword.fbx
+       62256  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS11_Hammer.fbx
+       57376  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS12_Sword.fbx
+       90528  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS13_Axe.fbx
+       75584  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS14_Hammer.fbx
+       74080  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS15_Sword.fbx
+      101120  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/OHS16_Sword.fbx
+       97808  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/THS01_Sword.fbx
+       43408  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/THS02_Sword.fbx
+       66000  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/THS03_Sword.fbx
+       90192  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/THS04_Sword.fbx
+       97648  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/THS05_Sword.fbx
+      112384  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/THS06_Sword.fbx
+      101168  Assets/RPGTinyHeroWavePBR/Mesh/Weapons/THS07_Sword.fbx
+        1144  Assets/Readme.asset
+       11413  Assets/Scenes/SampleScene.unity
+      224693  Assets/Suriyun/Tsuyu/Prefab/Tsuyu.prefab
+      222720  Assets/Suriyun/Tsuyu/Prefab/Tsuyu_Bikini.prefab
+      222719  Assets/Suriyun/Tsuyu/Prefab/Tsuyu_Nobra.prefab
+      227581  Assets/Suriyun/Tsuyu/Prefab/Tsuyu_withhat.prefab
+      257748  Assets/Suriyun/Tsuyu/Prefab/Water_Spirit.prefab
+       33075  Assets/Suriyun/UI/anim_button1.png
+       25084  Assets/Suriyun/UI/animation.png
+       23420  Assets/Suriyun/UI/emo.png
+       77058  Assets/Suriyun/UI/frame.png
+       67483  Assets/Suriyun/UI/icon.png
+      287427  Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph
+      279909  Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph
+      283866  Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph
+      277012  Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph
+        3966  Assets/TextMesh Pro/Sprites/EmojiOne.json
+       85036  Assets/ToonScapes/Shared Assets/Shaders/Functions/ToonScapes Terrain AddPass.asset
+       83757  Assets/ToonScapes/Shared Assets/Shaders/Functions/ToonScapes Terrain.asset
+      786476  Assets/ToonScapes/Shared Assets/Textures/TS_Noise_Texture_5A.tga
+       27431  Assets/ToonScapes/Shared Assets/Textures/TS_Toon_Ramp_1A.psd
+       25298  Assets/ToonScapes/Shared Assets/Textures/TS_Toon_Ramp_1B.psd
+       26916  Assets/ToonScapes/Shared Assets/Textures/TS_Toon_Ramp_1C.psd
+       26632  Assets/ToonScapes/Shared Assets/Textures/TS_Toon_Ramp_1E.psd
+    95253391  Assets/ToonScapes/Spring Isles/Demo/Demo_Scene_Day.unity
+    95252485  Assets/ToonScapes/Spring Isles/Demo/Demo_Scene_Night.unity
+     2447960  Assets/ToonScapes/Spring Isles/Demo/Grid_Scene.unity
+        7264  Assets/ToonScapes/Spring Isles/Models/Materials/TSI_Stone_Ruins_1C.mat
+        2640  Assets/ToonScapes/Spring Isles/Particles/Meshes/TSI_Particle_Quad_01A.prefab
+        2640  Assets/ToonScapes/Spring Isles/Particles/Meshes/TSI_Particle_Quad_02A.prefab
+        2640  Assets/ToonScapes/Spring Isles/Particles/Meshes/TSI_Particle_Quad_02B.prefab
+        2640  Assets/ToonScapes/Spring Isles/Particles/Meshes/TSI_Particle_Quad_03A.prefab
+        2639  Assets/ToonScapes/Spring Isles/Particles/Meshes/TSI_Particle_Quad_04A.prefab
+        2640  Assets/ToonScapes/Spring Isles/Particles/Meshes/TSI_Particle_Quad_04B.prefab
+        2461  Assets/ToonScapes/Spring Isles/Particles/Meshes/TSI_Particle_Quad_05A.prefab
+        2462  Assets/ToonScapes/Spring Isles/Particles/Meshes/TSI_Particle_Quad_05B.prefab
+       22710  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Props/TSI_Preset_Lamp_Arch_01A.prefab
+       18672  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Props/TSI_Preset_Lamp_Arch_02A.prefab
+       36856  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Props/TSI_Preset_Wood_Cabinet_01A.prefab
+       23273  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Props/TSI_Preset_Wood_Crate_01A.prefab
+       22283  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Props/TSI_Preset_Wood_Crate_02A.prefab
+       18513  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Props/TSI_Preset_Wood_Signboard_01A.prefab
+       31136  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Props/TSI_Preset_Wood_Table_01A.prefab
+       34964  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Props/TSI_Preset_Wood_Table_02A.prefab
+       28329  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Props/TSI_Preset_Wood_Table_03A.prefab
+      198173  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Bell_Tower_01B.prefab
+       17331  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Bridge_01A.prefab
+       60633  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gate_01A.prefab
+       75693  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gate_01B.prefab
+      484973  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gazebo_01B.prefab
+      454041  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gazebo_02A.prefab
+      397948  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gazebo_02B.prefab
+      335667  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gazebo_03A.prefab
+      341080  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gazebo_03B.prefab
+      285805  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gazebo_04A.prefab
+      290329  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gazebo_04B.prefab
+      227113  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gazebo_05A.prefab
+      246088  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gazebo_05B.prefab
+       88438  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Gong_Tower_01A.prefab
+      286329  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Kiosk_01A.prefab
+      292961  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Kiosk_01B.prefab
+      115208  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Kiosk_02A.prefab
+      116351  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Kiosk_02B.prefab
+       71493  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Kiosk_03A.prefab
+       71478  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Kiosk_03B.prefab
+      223026  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Kiosk_04A.prefab
+      227575  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Kiosk_04B.prefab
+      383080  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Pond_01A.prefab
+      135047  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Pond_02A.prefab
+      115802  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Stone_Shrine_01A.prefab
+       43353  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Stone_Shrine_02A.prefab
+      218786  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Stone_Tomb_01A.prefab
+      196178  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Stone_Tomb_02A.prefab
+      196256  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Stone_Tomb_03A.prefab
+      889300  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Temple_01B.prefab
+      113569  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Temple_Addon_01A.prefab
+      106091  Assets/ToonScapes/Spring Isles/Prefabs/Presets/Structures/TSI_Preset_Temple_Addon_01B.prefab
+         823  Assets/ToonScapes/Spring Isles/Terrain/Terrain Data/Layer_TSI_Terrain_Earth_01A.terrainlayer
+         823  Assets/ToonScapes/Spring Isles/Terrain/Terrain Data/Layer_TSI_Terrain_Grass_01A.terrainlayer
+         833  Assets/ToonScapes/Spring Isles/Terrain/Terrain Data/Layer_TSI_Terrain_River_Rocks_01A.terrainlayer
+         822  Assets/ToonScapes/Spring Isles/Terrain/Terrain Data/Layer_TSI_Terrain_Sand_01A.terrainlayer
+         823  Assets/ToonScapes/Spring Isles/Terrain/Terrain Data/Layer_TSI_Terrain_Stone_01A.terrainlayer
+    16777234  Assets/ToonScapes/Spring Isles/Textures/Background/TSI_BG_Hill_01N.tga
+       15479  Assets/TutorialInfo/Layout.wlt
+        3908  Assets/_Game/Art/Characters/Player/Materials/Body.mat
+        3913  Assets/_Game/Art/Characters/Player/Materials/Eye 12345.mat
+        3914  Assets/_Game/Art/Characters/Player/Materials/Face 12345.mat
+        3929  Assets/_Game/Art/Characters/Player/Materials/Shield_Sword_Cloth_01.mat
+        3957  Assets/_Game/Art/Characters/Player/Materials/Shield_Sword_Hair_01.mat
+        3916  Assets/_Game/Art/Characters/Player/Materials/Squire_Cloth.mat
+        3927  Assets/_Game/Art/Characters/Player/Materials/Weapon_Shield_Axe_01.mat
+        3930  Assets/_Game/Art/Characters/Player/Materials/Weapon_Shield_Sword_01.mat
+      333648  Assets/_Game/Art/Characters/Player/Mixamo/Maria WProp J J Ong@Falling Idle.fbx
+      367808  Assets/_Game/Art/Characters/Player/Mixamo/Maria WProp J J Ong@Falling To Landing.fbx
+      556672  Assets/_Game/Art/Characters/Player/Mixamo/Maria WProp J J Ong@Jump.fbx
+      411520  Assets/_Game/Art/Characters/Player/Mixamo/Maria WProp J J Ong@Sword And Shield Block Idle.fbx
+      308336  Assets/_Game/Art/Characters/Player/Mixamo/Maria WProp J J Ong@Sword And Shield Block.fbx
+      139680  Assets/_Game/Art/Fonts/BeVietnamPro-ExtraBold.ttf
+       18888  Assets/_Game/Art/Items/Icons/AxeIron.png
+       18125  Assets/_Game/Art/Items/Icons/Club.png
+        1003  Assets/_Game/Art/Sky/ProceduralSky.mat
+    12337996  Assets/_Game/Art/Terrain/Region01_TerrainData.asset
+        3266  Assets/_Game/Art/Terrain/Region01_TerrainLit.mat
+         868  Assets/_Game/Art/Terrain/aerial_rocks_02/aerial_rocks_02.terrainlayer
+         864  Assets/_Game/Art/Terrain/coast_sand_01/coast_sand_01.terrainlayer
+         872  Assets/_Game/Art/Terrain/forrest_ground_01/forrest_ground_01.terrainlayer
+         862  Assets/_Game/Art/Terrain/leafy_grass/leafy_grass.terrainlayer
+         865  Assets/_Game/Art/Terrain/rock_face_03/rock_face_03.terrainlayer
+         867  Assets/_Game/Art/Terrain/rocky_terrain_02/rocky_terrain_02.terrainlayer
+         862  Assets/_Game/Art/Terrain/rocky_trail/rocky_trail.terrainlayer
+         858  Assets/_Game/Art/Terrain/snow_02/snow_02.terrainlayer
+        5041  Assets/_Game/Art/Water/LakeWater.mat
+      267699  Assets/_Game/Art/Water/LakeWater_Grid.asset
+        2658  Assets/_Game/Prefabs/Forest/Details/TSI_Flower_Patch_01A.prefab
+        2655  Assets/_Game/Prefabs/Forest/Details/TSI_Flower_Patch_02A.prefab
+        2660  Assets/_Game/Prefabs/Forest/Details/TSI_Flower_Patch_03A.prefab
+        2656  Assets/_Game/Prefabs/Forest/Details/TSI_Grass_Patch_01A.prefab
+        2658  Assets/_Game/Prefabs/Forest/Details/TSI_Grass_Patch_03A.prefab
+        2656  Assets/_Game/Prefabs/Forest/Details/TSI_Grass_Patch_04A.prefab
+        2653  Assets/_Game/Prefabs/Forest/Details/TSI_Petals_01A.prefab
+        2653  Assets/_Game/Prefabs/Forest/Details/TSI_Plant_18A.prefab
+        2653  Assets/_Game/Prefabs/Forest/Details/TSI_Plant_21A.prefab
+        2660  Assets/_Game/Prefabs/Forest/Details/TSI_Wheat_Patch_01A.prefab
+        2717  Assets/_Game/Prefabs/Vegetation/Details/DP_SM_Dandelion_LOD0.prefab
+        2719  Assets/_Game/Prefabs/Vegetation/Details/DP_SM_Dandelion_LOD1.prefab
+        2717  Assets/_Game/Prefabs/Vegetation/Details/DP_SM_Fern_1a_LOD1.prefab
+        2713  Assets/_Game/Prefabs/Vegetation/Details/DP_SM_Fern_1a_LOD2.prefab
+        2640  Assets/_Game/Prefabs/Vegetation/Details/DP_SM_Grass_LOD1.prefab
+        2638  Assets/_Game/Prefabs/Vegetation/Details/DP_SM_Grass_LOD2.prefab
+        2713  Assets/_Game/Prefabs/Vegetation/Details/DP_SM_Poppy_LOD1.prefab
+        2713  Assets/_Game/Prefabs/Vegetation/Details/DP_SM_Poppy_LOD2.prefab
+        2720  Assets/_Game/Prefabs/Vegetation/Details/DP_SM_TallDryGrass_LOD1.prefab
+        2722  Assets/_Game/Prefabs/Vegetation/Details/DP_SM_TallDryGrass_LOD2.prefab
+        3415  Assets/_Game/Prefabs/Vegetation/Trees/PF Conifer Medium BOTD URP_Col.prefab
+        6246  Assets/_Game/Prefabs/Vegetation/Trees/SM_Bush01_A_LOD0_L3.prefab
+        4589  Assets/_Game/Prefabs/Vegetation/Trees/SM_TreeCascade_NM_01Red_Wind.prefab
+        4586  Assets/_Game/Prefabs/Vegetation/Trees/SM_TreeCascade_NM_01_Wind.prefab
+        4585  Assets/_Game/Prefabs/Vegetation/Trees/SM_TreeCascade_NM_02Red_Wind.prefab
+        4586  Assets/_Game/Prefabs/Vegetation/Trees/SM_TreeCascade_NM_02_Wind.prefab
+        7257  Assets/_Game/Prefabs/Vegetation/Trees/SM_Tree_01_L2.prefab
+        3394  Assets/_Game/Prefabs/Vegetation/Trees/SM_Tree_02_Col.prefab
+        5231  Assets/_Game/Settings/Volumes/DayVolumeProfile.asset

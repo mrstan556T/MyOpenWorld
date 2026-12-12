@@ -1,0 +1,24 @@
+# Asset sources
+
+| Asset | Where in project | Source | License |
+|---|---|---|---|
+| Terrain textures: rocky_terrain_02, leafy_grass, forrest_ground_01, rocky_trail, rock_face_03, aerial_rocks_02, coast_sand_01, snow_02 (2K diffuse, normal GL; mask map built from ARM + displacement) | `Assets/_Game/Art/Terrain/<id>/` | [Poly Haven](https://polyhaven.com/textures) | CC0 |
+| Early player tests: BIPER "Combat Girls Sword & Shield" (model, sword/shield animations) | `Assets/CombatGirlsCharacterPack/` (**gitignored** since 2026-12-09, pack untouched); URP materials + prefab in `Assets/_Game/Art/Characters/Player/`, `Assets/_Game/Prefabs/Characters/` | Unity Asset Store (paid) | Asset Store EULA: no redistribution |
+| Mixamo animations (player: Jump, Falling Idle, Falling To Landing, Sword And Shield Block / Block Idle, Picking Up) and monsters Mutant, Warrok, Maw with their animations | `Assets/_Game/Art/Characters/Player/Mixamo/`, `Assets/_Game/Art/Characters/Monsters/<name>/Mixamo/` | [Mixamo](https://www.mixamo.com) (Adobe) | Royalty-free in games; raw files not to be redistributed |
+| Advanced Procedural Skybox (clouds, stars, moon) | UPM package `com.bxkangki.advanced-procedural-skybox` @ 6ed1c60 | [BxKangKi/Unity-URP-Advanced-Procedural-Skybox](https://github.com/BxKangKi/Unity-URP-Advanced-Procedural-Skybox) | MIT (moon: NASA public domain) |
+| Sky shader copy `MyOpenWorld/MowSkybox` (graph copied from the skybox package above; adds ozone twilight + night floor in `MowSkyTwilight.hlsl`) | `Assets/_Game/Art/Sky/Shaders/` | derived from the package above | MIT |
+| Triplanar terrain shader (copy of URP TerrainLit with triplanar cliffs and macro variation) | `Assets/_Game/Art/Terrain/Shaders/` | Unity URP 17.3 package sources | Unity Companion License |
+| Leartes Studios "Medieval Lakeside Town" nature subset (trees, grass, ferns, flowers, rocks, terrain layers) | `Assets/LeartesStudios/MedievalLakesideTown/` (**gitignored**); our wind/foliage materials and prefabs in `Assets/_Game/Art/Vegetation/`, `Assets/_Game/Prefabs/Vegetation/` | Unity Asset Store (paid), from `G:\My Drive\TainguyenUnity\Leartes Studios\` | Asset Store EULA: no redistribution |
+| Conifers [BOTD] by forst (4 conifers with LODs, billboards, CTI URP shaders and wind) | `Assets/Forst/` (**gitignored**); used as terrain trees by `RegionVegetation`, wind via a WindZone + `CTI_URP_CustomWind` | [Unity Asset Store](https://assetstore.unity.com/packages/3d/vegetation/trees/conifers-botd-142076) (free), cached at `%APPDATA%/Unity/Asset Store-5.x/forst/` | Standard Asset Store EULA: no redistribution |
+| Item icons, resource models (log, rock, ore, metal bar, berry, wheat, gold), stone axe and pickaxe: Indie Marc "Colony Simulator" subset | `Assets/ColonySimulator/` (**gitignored**); our item prefabs in `Assets/_Game/Prefabs/Items/` | Unity Asset Store (paid), `G:\My Drive\TainguyenUnity\Indie Marc\` | Asset Store EULA: no redistribution |
+| Weapon meshes (club, axes, swords) and their PBR textures: Dungeon Mason "RPG Tiny Hero Wave PBR" subset | `Assets/RPGTinyHeroWavePBR/` (**gitignored**); URP material, held prefabs and rendered icons in `Assets/_Game/Art/Items/`, `Assets/_Game/Prefabs/Items/` | Unity Asset Store (paid), `G:\My Drive\TainguyenUnity\Dungeon Mason\` | Asset Store EULA: no redistribution |
+| UI font Be Vietnam Pro (SemiBold, ExtraBold) | `Assets/_Game/Art/Fonts/` | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/bevietnampro) | SIL Open Font License 1.1 (`OFL.txt` alongside) |
+| Agent skills (Unity, Blender, Scenario) installed in `~/.claude/skills` | outside the project | [scenario-labs/skills](https://github.com/scenario-labs/skills) @ 65cdc36 | MIT |
+
+Paid Asset Store packages (from `G:\My Drive\TainguyenUnity\`) are licensed to the user only and must not be redistributed: do not push them to a public repository.
+
+Re-importing the Leartes subset on a fresh clone: copy the nested `URP_MedievalLakesideTown.unitypackage` out of the Drive pack, build the subset with the seed list (dependency closure by GUID), then extract it into `Assets/` and refresh. Without it the scene still opens, but trees, grass and rocks are missing; rerun **MyOpenWorld/World/Repopulate Vegetation** after importing.
+
+Re-importing Conifers [BOTD]: download it in Package Manager > My Assets, then import only `Conifers_URP.unitypackage` (and the `Sources` folder) from the pack; skip the installer and the demo scene.
+
+Re-importing the Colony Simulator and RPG Tiny Hero subsets: extract only the listed paths from the Drive `.unitypackage` files (they are gzip tars: `<guid>/pathname`, `<guid>/asset`, `<guid>/asset.meta`), keeping the GUIDs: Colony `Sprites/Icons/`, `Models/Items/`, `Models/Tools/`, `Materials/`; Tiny Hero `Mesh/Weapons/OHS*.fbx`, `THS*.fbx`, `Texture/DefaultPBR/`, `Material/DefaultPBR.mat`. Then run **MyOpenWorld/Items/Build Item Content**.
